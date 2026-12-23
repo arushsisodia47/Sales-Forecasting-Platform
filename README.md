@@ -1,7 +1,7 @@
 # Sage Analytics — Sales Forecasting Platform
 
 An end-to-end, full-stack sales analytics and forecasting web application built on the Superstore Sales dataset (**9,800 orders**). It transforms raw retail transaction data into interactive revenue insights and **1-to-6-month demand forecasts** using SQLite, Machine Learning, FastAPI, and React.
-
+Live Demo:https://sales-forecasting-platform-five.vercel.app/
 
 ---
 
