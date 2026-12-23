@@ -1,0 +1,15 @@
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: #e6e9ec;
+  color: #1f2937;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}

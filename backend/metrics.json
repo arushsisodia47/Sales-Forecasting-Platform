@@ -1,0 +1,26 @@
+{
+  "model": "LinearRegression",
+  "mae": 12877.12,
+  "rmse": 16445.33,
+  "mape": 18.37,
+  "comparison": [
+    {
+      "model": "Naive Seasonal (Baseline)",
+      "mae": 18312.77,
+      "rmse": 21215.94,
+      "mape": 25.47
+    },
+    {
+      "model": "LinearRegression",
+      "mae": 12877.12,
+      "rmse": 16445.33,
+      "mape": 18.37
+    },
+    {
+      "model": "RandomForestRegressor",
+      "mae": 15910.15,
+      "rmse": 20574.79,
+      "mape": 20.33
+    }
+  ]
+}
