@@ -25,11 +25,13 @@ METRICS_PATH = ROOT / "backend" / "metrics.json"
 
 
 @app.get("/health")
+@app.get("/api/health")
 def health():
     return {"status": "ok"}
 
 
 @app.get("/filters")
+@app.get("/api/filters")
 def get_filters():
     df = pd.read_csv(CLEAN_CSV)
     categories = ["All"] + sorted(df["Category"].dropna().unique().tolist())
@@ -38,6 +40,7 @@ def get_filters():
 
 
 @app.get("/forecast")
+@app.get("/api/forecast")
 def get_forecast(
     category: str = Query("All"),
     region: str = Query("All"),
