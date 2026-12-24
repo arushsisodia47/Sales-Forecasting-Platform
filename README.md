@@ -5,8 +5,6 @@ A full-stack sales analytics and forecasting app. It trains a forecasting model 
 **Live demo:** https://sales-forecasting-platform-five.vercel.app/
 
 
-> Edit everything in [square brackets] before you commit. Delete any line that is not true for your project.
-
 ## What it does
 - Filters the data by category and region, with a forecast horizon of 1, 3 or 6 months.
 - Compares actual and forecast revenue, with bar and area views over the last 12 months or all time.
